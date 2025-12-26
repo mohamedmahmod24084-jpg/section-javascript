@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <script src="main.js"></script>
+   <section id="menu">
+     <div class="countainer">
+        <div class="head-menu">
+            <h2>our specail menu</h2>
+            <p>more than +25 years of experience</p>
+        </div>
+
+
+        <div class="main-menu">
+            <div class="menu-left">
+               <script>
+                for(i=0;i<6;i++){
+                     document.write(`
+                 <div class="item">
+
+                    <img src="${menuitems[i].image}" alt="">
+                    <div class="text">
+                        <h3>${menuitems[i].name}
+                            <span>${menuitems[i].price}</span>
+
+                        </h3>
+                        <p>${menuitems[i].description} </p>
+                    </div>
+                </div>
+               `)
+                }
+               </script>
+            </div>
+
+            <div class="menu-right">
+              <script>
+                for(i=6;i<12;i++){
+                    document.write(` 
+                     <div class="item">
+                    <img width="20%" src="${menuitems[i].image}" alt="">
+                    <div class="text">
+                        <h3>${menuitems[i].name}
+                            <span>${menuitems[i].price}</span>
+                        </h3>
+                        <p>${menuitems[i].description}</p>
+                    </div>
+                </div>`)
+                }
+              </script>
+            </div>  
+        </div>
+        <div class="button">
+            <a href="#"> explore for menu </a>
+        </div>
+    </div>
+</section> 
+   
+   
+
+</body>
+</html>

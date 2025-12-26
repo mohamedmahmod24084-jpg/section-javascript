@@ -1,0 +1,86 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#gallrey{
+    background-image: url("images/offer-background.jpg");
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+}
+#gallrey h2{
+height: 20vh;
+text-align: center;
+font-size: 40px;
+color: white;
+}
+
+.img-gallrey img{
+    width: 400px;
+    height: 250px;
+    border-radius:20px ;
+    transition: transform 0.5s ease;
+
+}
+.img-gallrey img:hover{
+    transform: scale(1.2);
+}
+.img-gallrey h2{
+    font-size: 60px;
+    color: white;
+    height: 20vh;
+    text-align: center;
+    margin: auto;
+}
+.img-gallrey{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+#box-container{
+    background-color: rgba(0, 0, 0, 0.7);
+    height: 100vh;
+    width: 100%;
+     position: fixed;
+    top: 0;
+    bottom: 0; 
+    display:none ;
+    z-index: 999;
+    justify-content: center;
+    align-items: center;
+
+}
+#box-item{
+    width: 70%;
+    height: 70%;
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+    position: relative;
+   
+    
+}
+#box-item i{
+    position: absolute;
+   transition: 0.5s ease;
+}
+#next{
+    top: 50%;
+    right: 15px;
+    transform: translateY(50%);
+
+}
+#prev{
+    top: 50%;
+    left: 15px;
+    transform: translateY(-50%);
+}
+#close{
+   right: 20px;
+    top: 15px;
+}
+
